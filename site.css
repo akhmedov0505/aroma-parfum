@@ -40,3 +40,7 @@ footer{background:var(--deep);color:#dfeae2}footer .w{display:grid;grid-template
 @media(prefers-reduced-motion:reduce){*,*::before,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}html{scroll-behavior:auto}.js [data-r]{opacity:1;transform:none}}
 
 @media(max-width:359px){header .w,header{gap:8px!important}header a{font-size:15px!important;letter-spacing:-.01em}.burger{margin-left:0!important}main a b,main a span{overflow-wrap:anywhere}main section>div{min-width:0}}
+/* Media refinements */
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){a:has(>img),button:has(>img){transition:box-shadow .32s ease}a:has(>img):hover,button:has(>img):hover{box-shadow:0 9px 25px #15162215}}
+ .near img,.shelf img,.adr img,.gr img,.it .ph img,.mo img,.mh img,.par img{border-radius:48% 48% 12px 12px / 23% 23% 12px 12px}.gr img{aspect-ratio:4/5;object-fit:cover}.pyr img{border-radius:50%}
